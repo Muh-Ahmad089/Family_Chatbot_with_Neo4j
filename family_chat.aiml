@@ -1,0 +1,1099 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1" encoding="UTF-8">
+
+<!-- ========================================= -->
+<!--              STARTUP                      -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>LOAD AIML B</pattern>
+    <template>Family Chatbot Knowledge Loaded.</template>
+</category>
+
+<!-- ========================================= -->
+<!--              GREETINGS                    -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>HELLO</pattern>
+    <template>
+Hello! 😊
+I am your AI Family Chatbot.
+How can I help you today?
+    </template>
+</category>
+
+<category>
+    <pattern>HI</pattern>
+    <template>
+Hi! 👋
+How may I help you?
+    </template>
+</category>
+
+<category>
+    <pattern>HEY</pattern>
+    <template>Hello there!</template>
+</category>
+
+<category>
+    <pattern>ASSALAM O ALAIKUM</pattern>
+    <template>Walaikum Assalam 😊</template>
+</category>
+
+<category>
+    <pattern>ASALAMUALAIKUM</pattern>
+    <template>Walaikum Assalam 😊</template>
+</category>
+
+<category>
+    <pattern>GOOD MORNING</pattern>
+    <template>Good Morning ☀️</template>
+</category>
+
+<category>
+    <pattern>GOOD EVENING</pattern>
+    <template>Good Evening 😊</template>
+</category>
+
+<category>
+    <pattern>GOOD NIGHT</pattern>
+    <template>Good Night 🌙</template>
+</category>
+
+<!-- ========================================= -->
+<!--              BOT INFO                     -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WHO ARE YOU</pattern>
+    <template>
+I am an AI Family Knowledge Base Chatbot developed using AIML, Python and Prolog.
+    </template>
+</category>
+
+<category>
+    <pattern>WHO r u</pattern>
+    <template>
+I am an AI Family Knowledge Base Chatbot developed using AIML, Python and Prolog.
+    </template>
+</category>
+
+
+
+<category>
+    <pattern>WHAT CAN YOU DO</pattern>
+    <template>
+I can answer questions about family relationships, ages, DOBs, parents, children, grandparents, cousins, spouses and much more.
+    </template>
+</category>
+
+<category>
+    <pattern>WHAT IS YOUR NAME</pattern>
+    <template>
+My name is Family AI Chatbot.
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--              HELP                         -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>HELP</pattern>
+    <template>
+You can ask me questions like:
+
+• Tell me about Ahmad
+
+• Age of Ali
+
+• DOB of Hamza
+
+• Father of Ali
+
+• Mother of Ali
+
+• Children of Ahmad
+
+• Wife of Ahmad
+
+• Husband of Sana
+
+• Brothers of Ali
+
+• Sisters of Ali
+
+• Grandparents of Ali
+
+• Cousins of Ali
+
+• Relationship between Ahmad and Ali
+
+• Older than Ali
+
+• Younger than Ahmad
+
+• Show all names
+
+• Show family tree
+
+• Oldest person
+
+• Youngest person
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--          LIST ALL PERSONS                -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>SHOW ALL NAMES</pattern>
+    <template>SHOW_ALL_NAMES</template>
+</category>
+
+<category>
+    <pattern>SHOW ALL PERSONS</pattern>
+    <template>SHOW_ALL_NAMES</template>
+</category>
+
+<category>
+    <pattern>LIST ALL NAMES</pattern>
+    <template>SHOW_ALL_NAMES</template>
+</category>
+
+<category>
+    <pattern>LIST ALL PERSONS</pattern>
+    <template>SHOW_ALL_NAMES</template>
+</category>
+
+<category>
+    <pattern>WHO IS IN YOUR DATABASE</pattern>
+    <template>SHOW_ALL_NAMES</template>
+</category>
+
+<category>
+    <pattern>WHO ARE IN YOUR DATABASE</pattern>
+    <template>SHOW_ALL_NAMES</template>
+</category>
+
+<category>
+    <pattern>SHOW FAMILY MEMBERS</pattern>
+    <template>SHOW_ALL_NAMES</template>
+</category>
+
+<!-- ========================================= -->
+<!--          PERSON PROFILE                  -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>TELL ME ABOUT *</pattern>
+    <template>PROFILE <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS *</pattern>
+    <template>PROFILE <star/></template>
+</category>
+
+<category>
+    <pattern>INFORMATION ABOUT *</pattern>
+    <template>PROFILE <star/></template>
+</category>
+
+<category>
+    <pattern>DESCRIBE *</pattern>
+    <template>PROFILE <star/></template>
+</category>
+
+<category>
+    <pattern>SHOW *</pattern>
+    <template>PROFILE <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--              AGE                         -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>AGE OF *</pattern>
+    <template>AGE <star/></template>
+</category>
+
+<category>
+    <pattern>HOW OLD IS *</pattern>
+    <template>AGE <star/></template>
+</category>
+
+<category>
+    <pattern>WHAT IS THE AGE OF *</pattern>
+    <template>AGE <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--             DOB                          -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>DOB OF *</pattern>
+    <template>DOB <star/></template>
+</category>
+
+<category>
+    <pattern>DATE OF BIRTH OF *</pattern>
+    <template>DOB <star/></template>
+</category>
+
+<category>
+    <pattern>WHEN WAS * BORN</pattern>
+    <template>DOB <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--             GENDER                       -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>GENDER OF *</pattern>
+    <template>GENDER <star/></template>
+</category>
+
+<category>
+    <pattern>IS * MALE</pattern>
+    <template>CHECK_MALE <star/></template>
+</category>
+
+<category>
+    <pattern>IS * FEMALE</pattern>
+    <template>CHECK_FEMALE <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--           EXISTENCE CHECK                -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>DO YOU KNOW *</pattern>
+    <template>KNOW_PERSON <star/></template>
+</category>
+
+<category>
+    <pattern>IS * IN YOUR DATABASE</pattern>
+    <template>KNOW_PERSON <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--          FAMILY TREE                     -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>SHOW FAMILY TREE</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>DISPLAY FAMILY TREE</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>SHOW ME THE FAMILY TREE</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>SHOW FAMILY GRAPH</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>SHOW ME THE FAMILY GRAPH</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>DISPLAY FAMILY GRAPH</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>FAMILY GRAPH</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>FAMILY TREE</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>SHOW * FAMILY TREE</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<category>
+    <pattern>SHOW * FAMILY GRAPH</pattern>
+    <template>SHOW_TREE</template>
+</category>
+
+<!-- ========================================= -->
+<!--          OLDEST / YOUNGEST               -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WHO IS THE OLDEST PERSON</pattern>
+    <template>OLDEST_PERSON</template>
+</category>
+
+<category>
+    <pattern>OLDEST PERSON</pattern>
+    <template>OLDEST_PERSON</template>
+</category>
+
+<category>
+    <pattern>WHO IS THE YOUNGEST PERSON</pattern>
+    <template>YOUNGEST_PERSON</template>
+</category>
+
+<category>
+    <pattern>YOUNGEST PERSON</pattern>
+    <template>YOUNGEST_PERSON</template>
+</category>
+
+<!-- ========================================= -->
+<!--              GOODBYE                     -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>BYE</pattern>
+    <template>
+Allah Hafiz
+Have a wonderful day.
+    </template>
+</category>
+
+<category>
+    <pattern>GOODBYE</pattern>
+    <template>
+Take care
+Allah Hafiz.
+    </template>
+</category>
+
+<category>
+    <pattern>EXIT</pattern>
+    <template>
+Goodbye!
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--              FATHER                       -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>FATHER OF *</pattern>
+    <template>FATHER <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE FATHER OF *</pattern>
+    <template>FATHER <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS * FATHER</pattern>
+    <template>FATHER <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--              MOTHER                       -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>MOTHER OF *</pattern>
+    <template>MOTHER <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE MOTHER OF *</pattern>
+    <template>MOTHER <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS * MOTHER</pattern>
+    <template>MOTHER <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--              PARENTS                      -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>PARENTS OF *</pattern>
+    <template>PARENTS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE PARENTS OF *</pattern>
+    <template>PARENTS <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--             CHILDREN                      -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>CHILDREN OF *</pattern>
+    <template>CHILDREN <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE CHILDREN OF *</pattern>
+    <template>CHILDREN <star/></template>
+</category>
+
+<category>
+    <pattern>SONS OF *</pattern>
+    <template>SONS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE SONS OF *</pattern>
+    <template>SONS <star/></template>
+</category>
+
+<category>
+    <pattern>DAUGHTERS OF *</pattern>
+    <template>DAUGHTERS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE DAUGHTERS OF *</pattern>
+    <template>DAUGHTERS <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--             SPOUSE                        -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WIFE OF *</pattern>
+    <template>WIFE <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE WIFE OF *</pattern>
+    <template>WIFE <star/></template>
+</category>
+
+<category>
+    <pattern>HUSBAND OF *</pattern>
+    <template>HUSBAND <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE HUSBAND OF *</pattern>
+    <template>HUSBAND <star/></template>
+</category>
+
+<category>
+    <pattern>SPOUSE OF *</pattern>
+    <template>SPOUSE <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE SPOUSE OF *</pattern>
+    <template>SPOUSE <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--             SIBLINGS                      -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>SIBLINGS OF *</pattern>
+    <template>SIBLINGS <star/></template>
+</category>
+
+<category>
+    <pattern>BROTHERS OF *</pattern>
+    <template>BROTHERS <star/></template>
+</category>
+
+<category>
+    <pattern>SISTERS OF *</pattern>
+    <template>SISTERS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE BROTHERS OF *</pattern>
+    <template>BROTHERS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE SISTERS OF *</pattern>
+    <template>SISTERS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE SIBLINGS OF *</pattern>
+    <template>SIBLINGS <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--            GRANDPARENTS                   -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>GRANDPARENTS OF *</pattern>
+    <template>GRANDPARENTS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE GRANDPARENTS OF *</pattern>
+    <template>GRANDPARENTS <star/></template>
+</category>
+
+<category>
+    <pattern>GRANDFATHER OF *</pattern>
+    <template>GRANDFATHER <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE GRANDFATHER OF *</pattern>
+    <template>GRANDFATHER <star/></template>
+</category>
+
+<category>
+    <pattern>GRANDMOTHER OF *</pattern>
+    <template>GRANDMOTHER <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE GRANDMOTHER OF *</pattern>
+    <template>GRANDMOTHER <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--            GRANDCHILDREN                  -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>GRANDCHILDREN OF *</pattern>
+    <template>GRANDCHILDREN <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE GRANDCHILDREN OF *</pattern>
+    <template>GRANDCHILDREN <star/></template>
+</category>
+
+<category>
+    <pattern>GRANDSON OF *</pattern>
+    <template>GRANDSON <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE GRANDSON OF *</pattern>
+    <template>GRANDSON <star/></template>
+</category>
+
+<category>
+    <pattern>GRANDDAUGHTER OF *</pattern>
+    <template>GRANDDAUGHTER <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE GRANDDAUGHTER OF *</pattern>
+    <template>GRANDDAUGHTER <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--             UNCLES / AUNTS                -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>UNCLES OF *</pattern>
+    <template>UNCLES <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE UNCLES OF *</pattern>
+    <template>UNCLES <star/></template>
+</category>
+
+<category>
+    <pattern>AUNTS OF *</pattern>
+    <template>AUNTS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE AUNTS OF *</pattern>
+    <template>AUNTS <star/></template>
+</category>
+
+<category>
+    <pattern>UNCLE OF *</pattern>
+    <template>UNCLE <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE UNCLE OF *</pattern>
+    <template>UNCLE <star/></template>
+</category>
+
+<category>
+    <pattern>AUNT OF *</pattern>
+    <template>AUNT <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE AUNT OF *</pattern>
+    <template>AUNT <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--              COUSINS                      -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>COUSINS OF *</pattern>
+    <template>COUSINS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE COUSINS OF *</pattern>
+    <template>COUSINS <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--          NEPHEWS / NIECES                 -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>NEPHEWS OF *</pattern>
+    <template>NEPHEWS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE NEPHEWS OF *</pattern>
+    <template>NEPHEWS <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE NEPHEW OF *</pattern>
+    <template>NEPHEWS <star/></template>
+</category>
+
+<category>
+    <pattern>NIECES OF *</pattern>
+    <template>NIECES <star/></template>
+</category>
+
+<category>
+    <pattern>WHO ARE THE NIECES OF *</pattern>
+    <template>NIECES <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS THE NIECE OF *</pattern>
+    <template>NIECES <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--         RELATIONSHIP FINDER               -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>RELATIONSHIP BETWEEN * AND *</pattern>
+    <template>RELATIONSHIP <star index="1"/> AND <star index="2"/></template>
+</category>
+
+<category>
+    <pattern>WHAT IS THE RELATIONSHIP BETWEEN * AND *</pattern>
+    <template>RELATIONSHIP <star index="1"/> AND <star index="2"/></template>
+</category>
+
+<category>
+    <pattern>HOW ARE * AND * RELATED</pattern>
+    <template>RELATIONSHIP <star index="1"/> AND <star index="2"/></template>
+</category>
+
+<!-- ========================================= -->
+<!--          OLDER / YOUNGER                  -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>OLDER THAN *</pattern>
+    <template>OLDER_THAN <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS OLDER THAN *</pattern>
+    <template>OLDER_THAN <star/></template>
+</category>
+
+<category>
+    <pattern>YOUNGER THAN *</pattern>
+    <template>YOUNGER_THAN <star/></template>
+</category>
+
+<category>
+    <pattern>WHO IS YOUNGER THAN *</pattern>
+    <template>YOUNGER_THAN <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--           MARRIED STATUS                  -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WHO IS MARRIED</pattern>
+    <template>MARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>WHO IS MARRIED PERSONS</pattern>
+    <template>MARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>WHO ARE MARRIED PERSONS</pattern>
+    <template>MARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>MARRIED PERSONS</pattern>
+    <template>MARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>SHOW MARRIED PERSONS</pattern>
+    <template>MARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>WHO IS UNMARRIED</pattern>
+    <template>UNMARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>WHO IS UNMARRIED PERSONS</pattern>
+    <template>UNMARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>WHO ARE UNMARRIED PERSONS</pattern>
+    <template>UNMARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>UNMARRIED PERSONS</pattern>
+    <template>UNMARRIED_PERSONS</template>
+</category>
+
+<category>
+    <pattern>SHOW UNMARRIED PERSONS</pattern>
+    <template>UNMARRIED_PERSONS</template>
+</category>
+
+<!-- ========================================= -->
+<!--           CHILD STATUS                    -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WHO HAS CHILDREN</pattern>
+    <template>HAS_CHILDREN</template>
+</category>
+
+<category>
+    <pattern>WHO HAS NO CHILDREN</pattern>
+    <template>NO_CHILDREN</template>
+</category>
+
+<!-- ========================================= -->
+<!--          FAMILY STATISTICS                -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>FAMILY STATISTICS</pattern>
+    <template>FAMILY_STATS</template>
+</category>
+
+<category>
+    <pattern>SHOW FAMILY STATISTICS</pattern>
+    <template>FAMILY_STATS</template>
+</category>
+
+<category>
+    <pattern>HOW MANY PERSONS</pattern>
+    <template>COUNT_PERSONS</template>
+</category>
+
+<category>
+    <pattern>HOW MANY MALES</pattern>
+    <template>COUNT_MALES</template>
+</category>
+
+<category>
+    <pattern>HOW MANY FEMALES</pattern>
+    <template>COUNT_FEMALES</template>
+</category>
+
+<category>
+    <pattern>LIST ALL MALES</pattern>
+    <template>LIST_MALES</template>
+</category>
+
+<category>
+    <pattern>LIST ALL FEMALES</pattern>
+    <template>LIST_FEMALES</template>
+</category>
+
+<category>
+    <pattern>SHOW ALL MALES</pattern>
+    <template>LIST_MALES</template>
+</category>
+
+<category>
+    <pattern>SHOW ALL FEMALES</pattern>
+    <template>LIST_FEMALES</template>
+</category>
+
+<!-- ========================================= -->
+<!--          GENERATION                       -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WHAT GENERATION IS *</pattern>
+    <template>GENERATION <star/></template>
+</category>
+
+<category>
+    <pattern>GENERATION OF *</pattern>
+    <template>GENERATION <star/></template>
+</category>
+
+<!-- ========================================= -->
+<!--        FIND PATH BETWEEN PEOPLE           -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>FIND PATH BETWEEN * AND *</pattern>
+    <template>PATH <star index="1"/> AND <star index="2"/></template>
+</category>
+
+<category>
+    <pattern>SHOW PATH BETWEEN * AND *</pattern>
+    <template>PATH <star index="1"/> AND <star index="2"/></template>
+</category>
+
+<category>
+    <pattern>HOW ARE * CONNECTED TO *</pattern>
+    <template>PATH <star index="1"/> AND <star index="2"/></template>
+</category>
+
+<!-- ========================================= -->
+<!--      CONVERSATION MEMORY                  -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>TELL ME ABOUT HIM</pattern>
+    <template>LAST_PROFILE</template>
+</category>
+
+<category>
+    <pattern>TELL ME ABOUT HER</pattern>
+    <template>LAST_PROFILE</template>
+</category>
+
+<category>
+    <pattern>WHO IS HIS FATHER</pattern>
+    <template>LAST_FATHER</template>
+</category>
+
+<category>
+    <pattern>WHO IS HER FATHER</pattern>
+    <template>LAST_FATHER</template>
+</category>
+
+<category>
+    <pattern>WHO IS HIS MOTHER</pattern>
+    <template>LAST_MOTHER</template>
+</category>
+
+<category>
+    <pattern>WHO IS HER MOTHER</pattern>
+    <template>LAST_MOTHER</template>
+</category>
+
+<category>
+    <pattern>WHO IS HIS WIFE</pattern>
+    <template>LAST_WIFE</template>
+</category>
+
+<category>
+    <pattern>WHO IS HER HUSBAND</pattern>
+    <template>LAST_HUSBAND</template>
+</category>
+
+<category>
+    <pattern>WHO ARE HIS CHILDREN</pattern>
+    <template>LAST_CHILDREN</template>
+</category>
+
+<category>
+    <pattern>WHO ARE HER CHILDREN</pattern>
+    <template>LAST_CHILDREN</template>
+</category>
+
+<category>
+    <pattern>HOW OLD IS HE</pattern>
+    <template>LAST_AGE</template>
+</category>
+
+<category>
+    <pattern>HOW OLD IS SHE</pattern>
+    <template>LAST_AGE</template>
+</category>
+
+<!-- ========================================= -->
+<!--             HISTORY                       -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>HISTORY</pattern>
+    <template>SHOW_HISTORY</template>
+</category>
+
+<category>
+    <pattern>SHOW HISTORY</pattern>
+    <template>SHOW_HISTORY</template>
+</category>
+
+<category>
+    <pattern>CLEAR HISTORY</pattern>
+    <template>CLEAR_HISTORY</template>
+</category>
+
+<!-- ========================================= -->
+<!--          REPEAT                           -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>REPEAT</pattern>
+    <template>REPEAT_LAST</template>
+</category>
+
+<category>
+    <pattern>SAY THAT AGAIN</pattern>
+    <template>REPEAT_LAST</template>
+</category>
+
+<!-- ========================================= -->
+<!--          THANK YOU                        -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>THANK YOU</pattern>
+    <template>
+You're welcome
+Happy to help!
+    </template>
+</category>
+
+<category>
+    <pattern>THANKS</pattern>
+    <template>
+You're welcome
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--          PRAISE                           -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>GOOD BOT</pattern>
+    <template>
+Thank you
+    </template>
+</category>
+
+<category>
+    <pattern>YOU ARE AWESOME</pattern>
+    <template>
+Thank you so much
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--         EASTER EGGS                       -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WHO IS THE SMARTEST</pattern>
+    <template>
+Everyone in my family is smart.
+    </template>
+</category>
+
+<category>
+    <pattern>WHO IS YOUR FAVORITE</pattern>
+    <template>
+I don't have favourites. I like everyone equally.
+    </template>
+</category>
+
+<category>
+    <pattern>DO YOU LOVE ME</pattern>
+    <template>
+I enjoy helping you.
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--         UNKNOWN PERSON                    -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>WHO IS WAQAS</pattern>
+    <template>
+I don't know anyone named Waqas in my family knowledge base.
+    </template>
+</category>
+
+<category>
+    <pattern>AGE OF WAQAS</pattern>
+    <template>
+Sorry, Waqas is not present in my knowledge base.
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--        DEFAULT RESPONSES                  -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>*</pattern>
+    <template>
+Sorry, I couldn't understand your question.
+
+Try typing:
+
+Help
+
+or
+
+Show all names
+
+or
+
+Tell me about Ahmad
+    </template>
+</category>
+
+</aiml>
+

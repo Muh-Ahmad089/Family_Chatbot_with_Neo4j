@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1" encoding="UTF-8">
+
+<!-- ========================================= -->
+<!--     PERSON REGISTRATION WIZARD            -->
+<!--     Entry points (work from any topic)    -->
+<!-- ========================================= -->
+
+<category>
+    <pattern>ADD PERSON *</pattern>
+    <template>
+        <think><set name="topic">REGISTRATION</set></think>
+        REGISTER_START <star/>
+    </template>
+</category>
+
+<category>
+    <pattern>REGISTER PERSON *</pattern>
+    <template>
+        <think><set name="topic">REGISTRATION</set></think>
+        REGISTER_START <star/>
+    </template>
+</category>
+
+<category>
+    <pattern>NEW PERSON *</pattern>
+    <template>
+        <think><set name="topic">REGISTRATION</set></think>
+        REGISTER_START <star/>
+    </template>
+</category>
+
+<!-- ========================================= -->
+<!--   Inside the wizard: every line typed     -->
+<!--   is treated as the answer to whatever    -->
+<!--   question Python just asked.             -->
+<!-- ========================================= -->
+
+<topic name="REGISTRATION">
+
+<category>
+    <pattern>CANCEL</pattern>
+    <template>
+        <think><set name="topic">NOSTATE</set></think>
+        REGISTER_CANCEL
+    </template>
+</category>
+
+<category>
+    <pattern>STOP</pattern>
+    <template>
+        <think><set name="topic">NOSTATE</set></think>
+        REGISTER_CANCEL
+    </template>
+</category>
+
+<category>
+    <pattern>*</pattern>
+    <template>REGISTER_ANSWER <star/></template>
+</category>
+
+</topic>
+
+</aiml>
